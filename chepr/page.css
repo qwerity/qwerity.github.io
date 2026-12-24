@@ -1,0 +1,9 @@
+.title { display: flex; align-items: center; gap: 14px; }
+.title img { width: 52px; height: 52px; border-radius: 12px; }
+.crumb { font-size: 13px; margin: 0 0 14px; }
+.crumb a, main a { color: var(--teal); }
+section { margin-bottom: 30px; }
+section p, section li { max-width: 70ch; }
+section ul { padding-left: 20px; }
+section li { margin: 6px 0; }
+html[lang="hy"] .en, html[lang="en"] .hy { display: none; }
