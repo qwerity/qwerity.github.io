@@ -1,1 +1,1 @@
-Welcome
+- [Chepr](chepr/): Armenian dictation that runs on your own device
